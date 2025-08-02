@@ -1,0 +1,222 @@
+{
+  "summary": {
+    "total_products": 353,
+    "categories": {
+      "Mobiles": 100,
+      "Fashion": 99,
+      "Electronics": 50,
+      "Home": 49,
+      "Travel": 0,
+      "Appliances": 0,
+      "Furniture": 50,
+      "Beauty,Toys & more": 5,
+      "Grocery": 0
+    },
+    "source_files_processed": [
+      "fasion.csv",
+      "Home & Kitchen.csv",
+      "furniture.csv",
+      "footwear.csv",
+      "flipkart-product-detail-pages (1).csv",
+      "flipkart-product-detail-pages.csv",
+      "mobile tablets.csv",
+      "tv & appliances.csv",
+      "mobile.csv"
+    ],
+    "category_mapping": {
+      "Mobiles": [
+        "mobile.csv",
+        "mobile tablets.csv"
+      ],
+      "Fashion": [
+        "fasion.csv",
+        "footwear.csv"
+      ],
+      "Electronics": [
+        "tv & appliances.csv"
+      ],
+      "Home": [
+        "Home & Kitchen.csv"
+      ],
+      "Travel": [],
+      "Appliances": [
+        "tv & appliances.csv"
+      ],
+      "Furniture": [
+        "furniture.csv"
+      ],
+      "Beauty,Toys & more": [],
+      "Grocery": []
+    }
+  },
+  "sample_data": {
+    "Mobiles": [
+      {
+        "name": "Case-Magic 2 in 1 Universal Stylus pen with Fine Point Disc Tip+Micro-Knit Hybrid Fiber Tip Stylus (Grey)",
+        "price": "₹250",
+        "original_price": "₹999",
+        "rating": "4",
+        "brand": "Case-Magic",
+        "image": "https://rukminim2.flixcart.com/image/416/416/xif0q/stylus/o/t/3/2-in-1-universal-stylus-pen-with-fine-point-disc-tip-micro-knit-original-imahamrfxadwzrew.jpeg?q=70&crop=false\nhttps://rukminim2.flixcart.com/image/312/312/xif0q/stylus/o/t/3/2-in-1-universal-stylus-pen-with-fine-point-disc-tip-micro-knit-original-imahamrfxadwzrew.jpeg?q=70&crop=false\nhttps://rukminim2.flixcart.com/image/312/312/xif0q/cleaning-glove/s/m/h/1-safety-hand-gloves-pu-coated-seamless-glove-with-smooth-grip-original-imah2mugveythewf.jpeg?q=70&crop=false\nhttps://rukminim2.flixcart.com/image/312/312/xif0q/stylus/i/a/y/capacitive-stylus-pen-for-touchscreen-devices-fine-point-original-imah5z2gcddxjhqg.jpeg?q=70&crop=false\nhttps://rukminim2.flixcart.com/image/312/312/xif0q/stylus/6/q/g/pack-of-5-universal-7mm-disc-tips-for-stylus-pen-high-precision-original-imahaz57bhfpcqec.jpeg?q=70&crop=false\nhttps://rukminim2.flixcart.com/image/312/312/xif0q/stylus/m/p/5/2-in-1-universal-stylus-pen-with-fine-point-disc-and-rubber-original-imahamrh3apzchje.jpeg?q=70&crop=false\nhttps://rukminim2.flixcart.com/image/312/312/xif0q/stylus/n/w/w/capacitive-stylus-pen-fine-tip-metal-body-magnetic-cover-for-ios-original-imahdrytegzfszqn.jpeg?q=70&crop=false\nhttps://rukminim2.flixcart.com/image/312/312/xif0q/stylus/w/s/n/stylus-pen-fast-charging-ipad-pencil-for-ipad-2018-2025-usp01-original-imahdhekz7eereab.jpeg?q=70&crop=false\nhttps://rukminim2.flixcart.com/image/312/312/xif0q/stylus/d/i/4/2-in-1-universal-stylus-pen-with-fine-point-disc-and-rubber-original-imahamrg2hyyzhkg.jpeg?q=70&crop=false\nhttps://rukminim2.flixcart.com/image/312/312/xif0q/stylus/h/y/r/3-in-1-capacitive-stylus-pen-pack-of-1-stylus-pen-stylus-3-in-1-original-imah6puzfvsqhf7f.jpeg?q=70&crop=false\nhttps://rukminim2.flixcart.com/image/312/312/xif0q/stylus/e/c/n/fpstyli-2gen-blk-fpstyli-2gen-elv-original-imahdg2fwmhfyggh.jpeg?q=70&crop=false\nhttps://rukminim2.flixcart.com/image/312/312/xif0q/art-set/o/4/u/artist-glove-drawing-glove-romoro-original-imah6bcmsbbwy6kn.jpeg?q=70&crop=false\nhttps://rukminim2.flixcart.com/image/312/312/xif0q/safety-glove/d/0/o/xl-2-safety-hand-work-glove-pu-coated-seamless-knit-glove-with-original-imah2sn9ctuxfhcw.jpeg?q=70&crop=false\nhttps://rukminim2.flixcart.com/image/312/312/xif0q/cleaning-glove/s/m/h/1-safety-hand-gloves-pu-coated-seamless-glove-with-smooth-grip-original-imah2mugveythewf.jpeg?q=70&crop=false\nhttps://rukminim2.flixcart.com/image/312/312/xif0q/paint-glove/c/p/q/2-l-esd-gloves-anti-static-carbon-fiber-pu-sky-enterprise-shop-original-imagzyfsqszfv6ws.jpeg?q=70&crop=false\nhttps://rukminim2.flixcart.com/image/312/312/kjrh2fk0-0/paint-glove/y/k/t/rubber-glove-paint-glove-cleaning-glove-gardening-glove-pink-original-imafz948hakkaznz.jpeg?q=70&crop=false\nhttps://rukminim2.flixcart.com/image/312/312/paint-glove/w/c/v/buy-2-pcs-microfiber-hand-gloves-with-free-jackly-31-in-1-original-imaes9fnyycuevha.jpeg?q=70&crop=false\nhttps://rukminim2.flixcart.com/image/312/312/xif0q/battery-charger/e/3/n/80w-adaptor-with-type-c-cable-charging-adapter-bis-certified-original-imahcmp8uz4qzhzh.jpeg?q=70&crop=false\nhttps://rukminim2.flixcart.com/image/312/312/xif0q/battery-charger/o/o/k/33w-fast-usb-charger-for-super-vooc-dart-dash-charging-with-red-original-imahd6ybyrr9sfvh.jpeg?q=70&crop=false\nhttps://rukminim2.flixcart.com/image/312/312/xif0q/data-cable/3-in-1-cable/i/a/5/fast-charging-data-cable-120w-portable-charger-cord-with-usb-original-imah3nxheshszys6.jpeg?q=70&crop=false\nhttps://rukminim2.flixcart.com/image/312/312/xif0q/usb-gadget/0/4/d/compact-usb-mini-fan-for-personal-cooling-rechargeable-pink-24-original-imahdg3rzpcktdty.jpeg?q=70&crop=false\nhttps://rukminim2.flixcart.com/image/312/312/xif0q/usb-gadget/e/m/v/compact-usb-mini-fan-for-personal-cooling-rechargeable-blue-original-imahdgf7zfxaghje.jpeg?q=70&crop=false\nhttps://rukminim2.flixcart.com/image/312/312/xif0q/battery-charger/w/1/t/25w-type-c-mobile-charger-superfast-charging-mak-original-imahaftryvd7gyyw.jpeg?q=70&crop=false\nhttps://rukminim2.flixcart.com/image/312/312/xif0q/headphone-pouch-case/n/g/q/m19-tws-original-imah5kb4b89kftnu.jpeg?q=70&crop=false\nhttps://rukminim2.flixcart.com/image/312/312/xif0q/headphone-pouch-case/3/f/y/m19-rls-original-imahedfe2dstgmgf.jpeg?q=70&crop=false\nhttps://rukminim2.flixcart.com/image/312/312/xif0q/mobile-holder/l/p/d/clip-mobile-stand-holder-metal-built-cell-phone-stand-lazy-mount-original-imahbgzw5xzrvybg.jpeg?q=70&crop=false\nhttps://rukminim2.flixcart.com/image/312/312/xif0q/data-cable/lightning-cable/v/y/k/data-sync-transfer-and-charging-usb-for-iphone-4-4s-4g-ipod-original-imah6ff8pnnbzbk3.jpeg?q=70&crop=false\nhttps://rukminim2.flixcart.com/image/312/312/xif0q/battery-charger/7/2/s/33w-turbo-charge-fast-usb-charger-with-white-usb-to-c-cable-for-original-imahd83qw8dnhmxv.jpeg?q=70&crop=false\nhttps://rukminim2.flixcart.com/image/312/312/kura1e80/mobile-accessories-combo/m/b/b/2-4-amp-fast-charger-2-prifakt-original-imag7t6zvagutaz3.jpeg?q=70&crop=false",
+        "discount": "74% off",
+        "source_file": "mobile tablets.csv"
+      },
+      {
+        "name": "Mobofix Noise fit Active watch screen guard Charging Pad",
+        "price": "₹197",
+        "original_price": "₹999",
+        "rating": "3.4",
+        "brand": "Mobofix",
+        "image": "https://rukminim2.flixcart.com/image/416/416/xif0q/charging-pad/0/f/h/noise-fit-active-watch-screen-guard-veemak-original-imah7rhvzmyyqmgp.jpeg?q=70&crop=false\nhttps://rukminim2.flixcart.com/image/312/312/xif0q/charging-pad/0/f/h/noise-fit-active-watch-screen-guard-veemak-original-imah7rhvzmyyqmgp.jpeg?q=70&crop=false\nhttps://rukminim2.flixcart.com/image/312/312/xif0q/charging-pad-receiver/y/j/k/mobile-holder-mobile-charging-pad-mobile-holder-240-prabal-original-imahcgrtzkbenank.jpeg?q=70&crop=false\nhttps://rukminim2.flixcart.com/image/312/312/xif0q/smartwatch/i/q/h/34-unfilter-magnetic-suction-charger-for-2-pin-noise-colorfit-original-imah35fgpadfyh2h.jpeg?q=70&crop=false\nhttps://rukminim2.flixcart.com/image/312/312/l1zc6fk0/data-cable/micro-usb-cable/q/p/o/universal-usb-cable-watch-charger-magnetic-4-pin-watch-charger-original-imagdfdyhngayqgg.jpeg?q=70&crop=false\nhttps://rukminim2.flixcart.com/image/312/312/xif0q/charging-pad/j/u/b/watch-charger-w26-charger-4mm-adapter-length-45-cm-veemak-original-imah7rhuchhaqgyk.jpeg?q=70&crop=false\nhttps://rukminim2.flixcart.com/image/312/312/xif0q/charging-pad/0/f/h/noise-fit-active-watch-screen-guard-veemak-original-imah7rhvzmyyqmgp.jpeg?q=70&crop=false\nhttps://rukminim2.flixcart.com/image/312/312/xif0q/charging-pad/b/c/p/2-in-1-charging-cable-lightning-micro-with-mobile-holder-original-imaggkwy2pwu58fm.jpeg?q=70&crop=false\nhttps://rukminim2.flixcart.com/image/312/312/xif0q/charging-pad/o/d/a/2-pin-watch-charger-wide-compatibility-safe-charging-premium-original-imahe925jqhhuhnz.jpeg?q=70&crop=false\nhttps://rukminim2.flixcart.com/image/312/312/xif0q/charging-pad/6/k/y/smart-watch-2-pins-magnetic-suction-charger-cable-compatible-original-imah7rhvr6wdyeyn.jpeg?q=70&crop=false\nhttps://rukminim2.flixcart.com/image/312/312/xif0q/charging-pad/w/f/w/universal-2-pin-clip-charger-for-smartwatch-apna-kanha-original-imagu5njheh9wtkf.jpeg?q=70&crop=false\nhttps://rukminim2.flixcart.com/image/312/312/xif0q/battery-charger/e/3/n/80w-adaptor-with-type-c-cable-charging-adapter-bis-certified-original-imahcmp8uz4qzhzh.jpeg?q=70&crop=false\nhttps://rukminim2.flixcart.com/image/312/312/xif0q/battery-charger/o/o/k/33w-fast-usb-charger-for-super-vooc-dart-dash-charging-with-red-original-imahd6ybyrr9sfvh.jpeg?q=70&crop=false\nhttps://rukminim2.flixcart.com/image/312/312/xif0q/data-cable/3-in-1-cable/i/a/5/fast-charging-data-cable-120w-portable-charger-cord-with-usb-original-imah3nxheshszys6.jpeg?q=70&crop=false\nhttps://rukminim2.flixcart.com/image/312/312/xif0q/usb-gadget/0/4/d/compact-usb-mini-fan-for-personal-cooling-rechargeable-pink-24-original-imahdg3rzpcktdty.jpeg?q=70&crop=false\nhttps://rukminim2.flixcart.com/image/312/312/xif0q/usb-gadget/e/m/v/compact-usb-mini-fan-for-personal-cooling-rechargeable-blue-original-imahdgf7zfxaghje.jpeg?q=70&crop=false\nhttps://rukminim2.flixcart.com/image/312/312/xif0q/battery-charger/w/1/t/25w-type-c-mobile-charger-superfast-charging-mak-original-imahaftryvd7gyyw.jpeg?q=70&crop=false\nhttps://rukminim2.flixcart.com/image/312/312/xif0q/headphone-pouch-case/n/g/q/m19-tws-original-imah5kb4b89kftnu.jpeg?q=70&crop=false\nhttps://rukminim2.flixcart.com/image/312/312/xif0q/headphone-pouch-case/3/f/y/m19-rls-original-imahedfe2dstgmgf.jpeg?q=70&crop=false\nhttps://rukminim2.flixcart.com/image/312/312/xif0q/mobile-holder/l/p/d/clip-mobile-stand-holder-metal-built-cell-phone-stand-lazy-mount-original-imahbgzw5xzrvybg.jpeg?q=70&crop=false\nhttps://rukminim2.flixcart.com/image/312/312/xif0q/data-cable/lightning-cable/v/y/k/data-sync-transfer-and-charging-usb-for-iphone-4-4s-4g-ipod-original-imah6ff8pnnbzbk3.jpeg?q=70&crop=false\nhttps://rukminim2.flixcart.com/image/312/312/xif0q/battery-charger/7/2/s/33w-turbo-charge-fast-usb-charger-with-white-usb-to-c-cable-for-original-imahd83qw8dnhmxv.jpeg?q=70&crop=false\nhttps://rukminim2.flixcart.com/image/312/312/kura1e80/mobile-accessories-combo/m/b/b/2-4-amp-fast-charger-2-prifakt-original-imag7t6zvagutaz3.jpeg?q=70&crop=false",
+        "discount": "80% off",
+        "source_file": "mobile tablets.csv"
+      },
+      {
+        "name": "Proelite Tempered Glass Guard for Lenovo Tab M11 11 inch (Pack of 1)",
+        "price": "₹640",
+        "original_price": "₹1,999",
+        "rating": "4.1",
+        "brand": "",
+        "image": "https://rukminim2.flixcart.com/image/416/416/xif0q/screen-guard/screen-guard/x/f/k/1packtemperedlenovom11-proelite-original-imagz6nhmmyhafwg.jpeg?q=70&crop=false\nhttps://rukminim2.flixcart.com/image/312/312/xif0q/screen-guard/screen-guard/x/f/k/1packtemperedlenovom11-proelite-original-imagz6nhmmyhafwg.jpeg?q=70&crop=false\nhttps://rukminim2.flixcart.com/image/312/312/kjkbv680-0/mobile-camera-lens-protector/j/g/g/great-camera-protector-pack-of-0-01-hirdesh-original-imafz3mffpgfvysh.jpeg?q=70&crop=false\nhttps://rukminim2.flixcart.com/image/312/312/xif0q/screen-guard/tempered-glass/t/l/v/mahesh5-cover-capital-original-imah39rgwabf9z2m.jpeg?q=70&crop=false\nhttps://rukminim2.flixcart.com/image/312/312/xif0q/screen-guard/screen-guard/o/a/r/2packtemperedtaba9plus-proelite-original-imahc42z64guhsg4.jpeg?q=70&crop=false\nhttps://rukminim2.flixcart.com/image/312/312/xif0q/screen-guard/tempered-glass/g/v/x/1packtemperedrealmepad2lite-proelite-original-imah5pzhne9y3qj6.jpeg?q=70&crop=false\nhttps://rukminim2.flixcart.com/image/312/312/xif0q/screen-guard/tempered-glass/c/o/e/1packtemperedipadpro11m4-proelite-original-imah3t6ze8nkmz9t.jpeg?q=70&crop=false\nhttps://rukminim2.flixcart.com/image/312/312/xif0q/screen-guard/tempered-glass/l/t/a/tgsp-pck1-redmi-pad-se-mobiviile-original-imah4ttczm3eyybw.jpeg?q=70&crop=false\nhttps://rukminim2.flixcart.com/image/312/312/xif0q/screen-guard/tempered-glass/x/v/v/mahesh1-cover-capital-original-imahfptfcawxgdd3.jpeg?q=70&crop=false\nhttps://rukminim2.flixcart.com/image/312/312/xif0q/screen-guard/screen-guard/p/9/8/1packtemperedtaba9plus-proelite-original-imah7n6chrhzafr7.jpeg?q=70&crop=false\nhttps://rukminim2.flixcart.com/image/312/312/xif0q/screen-guard/tempered-glass/t/b/j/pad32359-cover-capital-original-imah5jt6tcye4vr5.jpeg?q=70&crop=false\nhttps://rukminim2.flixcart.com/image/312/312/xif0q/battery-charger/e/3/n/80w-adaptor-with-type-c-cable-charging-adapter-bis-certified-original-imahcmp8uz4qzhzh.jpeg?q=70&crop=false\nhttps://rukminim2.flixcart.com/image/312/312/xif0q/battery-charger/o/o/k/33w-fast-usb-charger-for-super-vooc-dart-dash-charging-with-red-original-imahd6ybyrr9sfvh.jpeg?q=70&crop=false\nhttps://rukminim2.flixcart.com/image/312/312/xif0q/data-cable/3-in-1-cable/i/a/5/fast-charging-data-cable-120w-portable-charger-cord-with-usb-original-imah3nxheshszys6.jpeg?q=70&crop=false\nhttps://rukminim2.flixcart.com/image/312/312/xif0q/usb-gadget/0/4/d/compact-usb-mini-fan-for-personal-cooling-rechargeable-pink-24-original-imahdg3rzpcktdty.jpeg?q=70&crop=false\nhttps://rukminim2.flixcart.com/image/312/312/xif0q/usb-gadget/e/m/v/compact-usb-mini-fan-for-personal-cooling-rechargeable-blue-original-imahdgf7zfxaghje.jpeg?q=70&crop=false\nhttps://rukminim2.flixcart.com/image/312/312/xif0q/battery-charger/w/1/t/25w-type-c-mobile-charger-superfast-charging-mak-original-imahaftryvd7gyyw.jpeg?q=70&crop=false\nhttps://rukminim2.flixcart.com/image/312/312/xif0q/headphone-pouch-case/n/g/q/m19-tws-original-imah5kb4b89kftnu.jpeg?q=70&crop=false\nhttps://rukminim2.flixcart.com/image/312/312/xif0q/headphone-pouch-case/3/f/y/m19-rls-original-imahedfe2dstgmgf.jpeg?q=70&crop=false\nhttps://rukminim2.flixcart.com/image/312/312/xif0q/mobile-holder/l/p/d/clip-mobile-stand-holder-metal-built-cell-phone-stand-lazy-mount-original-imahbgzw5xzrvybg.jpeg?q=70&crop=false\nhttps://rukminim2.flixcart.com/image/312/312/xif0q/data-cable/lightning-cable/v/y/k/data-sync-transfer-and-charging-usb-for-iphone-4-4s-4g-ipod-original-imah6ff8pnnbzbk3.jpeg?q=70&crop=false\nhttps://rukminim2.flixcart.com/image/312/312/xif0q/battery-charger/7/2/s/33w-turbo-charge-fast-usb-charger-with-white-usb-to-c-cable-for-original-imahd83qw8dnhmxv.jpeg?q=70&crop=false\nhttps://rukminim2.flixcart.com/image/312/312/kura1e80/mobile-accessories-combo/m/b/b/2-4-amp-fast-charger-2-prifakt-original-imag7t6zvagutaz3.jpeg?q=70&crop=false",
+        "discount": "67% off",
+        "source_file": "mobile tablets.csv"
+      }
+    ],
+    "Fashion": [
+      {
+        "name": "EIGHTEEN UP Men Checkered Casual Blue, White Shirt",
+        "price": "₹398",
+        "original_price": "₹1,899",
+        "rating": "",
+        "brand": "EIGHTEEN UP",
+        "image": "https://rukminim2.flixcart.com/image/416/416/xif0q/shirt/p/m/a/xl-sh-chi-2-u-turn-original-imah5jewtkqhsz8k.jpeg?q=70&crop=false",
+        "discount": "79% off",
+        "source_file": "fasion.csv"
+      },
+      {
+        "name": "javier Men Solid Casual Brown Shirt",
+        "price": "₹376",
+        "original_price": "₹1,299",
+        "rating": "",
+        "brand": "javier",
+        "image": "https://rukminim2.flixcart.com/image/416/416/xif0q/shirt/f/r/t/s-fk-may-linen-full-shirt-vraj-shopee-original-imahcyue8grffgpa.jpeg?q=70&crop=false",
+        "discount": "71% off",
+        "source_file": "fasion.csv"
+      },
+      {
+        "name": "MANIAC Printed Men Round Neck White, Brown T-Shirt",
+        "price": "₹799",
+        "original_price": "₹2,289",
+        "rating": "",
+        "brand": "MANIAC",
+        "image": "https://rukminim2.flixcart.com/image/416/416/xif0q/t-shirt/g/u/c/s-mn25-rn-fs-cream-brwn-slvtap-inspire-maniac-original-imahdg3gpwatrtfr.jpeg?q=70&crop=false",
+        "discount": "65% off",
+        "source_file": "fasion.csv"
+      }
+    ],
+    "Electronics": [
+      {
+        "name": "LG AI TV UR7500 139 cm (55 inch) Ultra HD (4K) LED Smart WebOS TV 2025 Edition with Alpha5 AI Processor 4K Gen6 | 100+ Free LG Channels | 4K Upscaling | AI Brightness Control | AI Sound (Virtual Surround 5.1 Up-mix) | FTA Satellite Port | Magic Remote Compatible | 60Hz Refresh Rate | Alexa Built In | Works with Apple Air Play (55UR75006LC)",
+        "price": "₹40,990",
+        "original_price": "₹71,990",
+        "rating": "4.4",
+        "brand": "",
+        "image": "https://rukminim2.flixcart.com/image/416/416/xif0q/television/m/c/f/-original-imahdzrccjqqfhqc.jpeg?q=70&crop=false",
+        "discount": "43% off",
+        "source_file": "tv & appliances.csv"
+      },
+      {
+        "name": "TCL P71B Pro 189 cm (75 inch) QLED Ultra HD (4K) Smart Google TV with Hands Free Voice Control |Dolby Vision- Atmos | DTS Virtual : X, ONKYO 2.1ch |120Hz Game Accelerator (75P71B Pro) (75P71B Pro)",
+        "price": "₹61,999",
+        "original_price": "₹2,58,990",
+        "rating": "4.2",
+        "brand": "",
+        "image": "https://rukminim2.flixcart.com/image/416/416/xif0q/television/a/c/x/-original-imah9m5yb79utnfw.jpeg?q=70&crop=false",
+        "discount": "76% off",
+        "source_file": "tv & appliances.csv"
+      },
+      {
+        "name": "Samsung Crystal 4K Vista 108 cm (43 inch) Ultra HD (4K) LED Smart Tizen TV 2025 Edition with 4K Upscaling | HDR 10+ | PurColor | Slim Look | Samsung Knox Security | Endless Free Content | Voice Ready with SmartThings App | Universal Gestures (UA43UE81AFULXL)",
+        "price": "₹28,990",
+        "original_price": "₹42,900",
+        "rating": "4.3",
+        "brand": "",
+        "image": "https://rukminim2.flixcart.com/image/416/416/xif0q/television/u/d/4/-original-imahbzrghzxhsh4h.jpeg?q=70&crop=false",
+        "discount": "32% off",
+        "source_file": "tv & appliances.csv"
+      }
+    ],
+    "Home": [
+      {
+        "name": "DUROFEEL Starline Dual Plus 5 inch Double High Density (HD) Foam Mattress (L x W: 75 inch x 48 inch)",
+        "price": "₹4,249",
+        "original_price": "₹6,999",
+        "rating": "3.7",
+        "brand": "DUROFEEL",
+        "image": "https://rukminim2.flixcart.com/image/416/416/xif0q/bed-mattress/c/d/p/normal-top-queen-5-60-75-starline-dual-plus-pu-foam-high-density-original-imagt3qcjszgjrg9.jpeg?q=70&crop=false",
+        "discount": "39% off",
+        "source_file": "Home & Kitchen.csv"
+      },
+      {
+        "name": "duroflex Livein Essential Orthopedic, Pressure Relieving Memory Foam, Roll Pack, 6 inch Double High Resilience (HR) Foam Mattress (L x W: 72 inch x 48 inch)",
+        "price": "₹8,119",
+        "original_price": "₹15,799",
+        "rating": "4.3",
+        "brand": "duroflex",
+        "image": "https://rukminim2.flixcart.com/image/416/416/xif0q/bed-mattress/8/6/o/normal-top-queen-8-60-72-livein-essential-orthopedic-pressure-original-imahdvh225yrfvgn.jpeg?q=70&crop=false",
+        "discount": "48% off",
+        "source_file": "Home & Kitchen.csv"
+      },
+      {
+        "name": "duroflex LiveIn Bounce - 3 Zone Pocket Spring with HR Foam Hybrid Roll Pack Mattress 8 inch Queen Pocket Spring Mattress (L x W: 78 inch x 60 inch)",
+        "price": "₹12,349",
+        "original_price": "₹23,999",
+        "rating": "4.3",
+        "brand": "duroflex",
+        "image": "https://rukminim2.flixcart.com/image/416/416/xif0q/bed-mattress/7/p/s/normal-top-king-6-70-75-livein-bounce-3-zone-pocket-spring-with-original-imahdh5sbhwhefuz.jpeg?q=70&crop=false",
+        "discount": "48% off",
+        "source_file": "Home & Kitchen.csv"
+      }
+    ],
+    "Furniture": [
+      {
+        "name": "STAR 4XL Faux Leather Piping Bean Bag for Adults with Premium Comfort Design Teardrop Bean Bag  With Bean Filling (Tan, Black)",
+        "price": "",
+        "rating": "",
+        "brand": "STAR",
+        "image": "https://rukminim2.flixcart.com/image/416/416/xif0q/bean-bag/k/g/u/jumbo-s-t-a-r-6xl-piping-tan-blk-pip-star-original-imaheea9jawgpuvt.jpeg?q=70&crop=false",
+        "source_file": "furniture.csv"
+      },
+      {
+        "name": "Seventh Heaven XXXL Filled Bean Bag with Cushion and Footrest - Scratch Resistant Premium Leatherite Bean Bag Footstool  With Bean Filling (Purple)",
+        "price": "₹1,699",
+        "rating": "",
+        "brand": "Seventh Heaven",
+        "image": "https://rukminim2.flixcart.com/image/416/416/xif0q/bean-bag/o/g/x/xxxl-gk-beanbag-puffy-cushion-3xl-r51-purple-seventh-heaven-original-imah4uv8uwvxegsy.jpeg?q=70&crop=false",
+        "source_file": "furniture.csv"
+      },
+      {
+        "name": "SPACEX XXXL Classic Premium Grade Leatherette/Pre-Filled Bean Bag/Comfortable/Sustainable Teardrop Bean Bag  With Bean Filling (Black, Brown)",
+        "price": "₹1,523",
+        "rating": "",
+        "brand": "SPACEX",
+        "image": "https://rukminim2.flixcart.com/image/416/416/kwl0akw0/bean-bag/z/5/s/xxxl-spx102-blkbrn-spacex-original-imag988bvhjmayea.jpeg?q=70&crop=false",
+        "source_file": "furniture.csv"
+      }
+    ],
+    "Beauty,Toys & more": [
+      {
+        "name": "KILLER Men's Stylish Durable & Comfortable Lightweight Sneaker Sneakers For Men  (Beige , 7)",
+        "source_file": "flipkart-product-detail-pages (1).csv"
+      },
+      {
+        "name": "Ezey Canvas Shoe Polish -White (120gm) Set of 2 Pcs Canvas Shoe Liquid Polish  (White)",
+        "source_file": "flipkart-product-detail-pages (1).csv"
+      },
+      {
+        "name": "Quirkmall Women Heel Tip Replacements  (2 Tips)",
+        "source_file": "flipkart-product-detail-pages (1).csv"
+      }
+    ]
+  }
+}

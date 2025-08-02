@@ -1,0 +1,345 @@
+$ cd /workspace && ls -la
+total 25838
+drwxr-xr-x 299 root root 13238272 Aug  2 01:39 .
+drwxr-xr-x   1 root root      119 Aug  2 01:27 ..
+drwxr-xr-x   2 root root     4096 Aug  2 01:35 .MGXTools
+drwxr-xr-x  50 root root   208896 Jul 31 10:04 .git
+-rw-r--r--   1 root root     1472 Jul 31 10:04 .gitattributes
+-rw-r--r--   1 root root      476 Jul 31 10:04 .gitignore
+-rw-r--r--   1 root root    37733 Aug  2 01:39 .timeline.json
+-rw-r--r--   1 root root    21920 Aug  2 01:38 category_data_summary.json
+-rw-r--r--   1 root root   179297 Aug  2 01:38 code.ipynb
+drwxr-xr-x 230 root root  4952064 Aug  2 01:36 flipkart-2
+-rw-r--r--   1 root root   202120 Aug  2 01:38 organized_category_data.json
+drwxr-xr-x  13 root root  7610368 Aug  2 01:31 uploads
+$ cd /workspace/flipkart-2 && ls -la
+
+total 22360
+drwxr-xr-x 230 root root  4952064 Aug  2 01:36 .
+drwxr-xr-x 299 root root 13238272 Aug  2 01:39 ..
+drwxr-xr-x 226 root root  4706304 Aug  2 01:36 flipkart-mern-master
+$ cd /workspace/flipkart-2/flipkart-mern-master && ls -la
+
+total 14185
+drwxr-xr-x 226 root root 4706304 Aug  2 01:36 .
+drwxr-xr-x 230 root root 4952064 Aug  2 01:36 ..
+-rw-r--r--   1 root root      74 Aug  2 01:36 .gitignore
+-rw-r--r--   1 root root    1068 Aug  2 01:36 LICENSE
+-rw-r--r--   1 root root      27 Aug  2 01:36 Procfile
+-rw-r--r--   1 root root    4790 Aug  2 01:36 README.md
+drwxr-xr-x  21 root root   94208 Aug  2 01:36 backend
+drwxr-xr-x 191 root root 4530176 Aug  2 01:36 frontend
+-rw-r--r--   1 root root  231202 Aug  2 01:36 package-lock.json
+-rw-r--r--   1 root root     969 Aug  2 01:36 package.json
+-rw-r--r--   1 root root    1235 Aug  2 01:36 server.js
+-rw-r--r--   1 root root     190 Aug  2 01:36 vercel.json
+$ head -50 /workspace/organized_category_data.json
+
+{
+  "categories": {
+    "Mobiles": [
+      {
+        "name": "Case-Magic 2 in 1 Universal Stylus pen with Fine Point Disc Tip+Micro-Knit Hybrid Fiber Tip Stylus (Grey)",
+        "price": "250",
+        "original_price": "999",
+        "rating": "4",
+        "brand": "Case-Magic",
+        "image": "https://rukminim2.flixcart.com/image/416/416/xif0q/stylus/o/t/3/2-in-1-universal-stylus-pen-with-fine-point-disc-tip-micro-knit-original-imahamrfxadwzrew.jpeg?q=70&crop=false",
+        "discount": "74",
+        "source_file": "mobile tablets.csv",
+        "id": "6cc86ccc",
+        "category": "Mobiles"
+      },
+      {
+        "name": "Mobofix Noise fit Active watch screen guard Charging Pad",
+        "price": "197",
+        "original_price": "999",
+        "rating": "3.4",
+        "brand": "Mobofix",
+        "image": "https://rukminim2.flixcart.com/image/416/416/xif0q/charging-pad/0/f/h/noise-fit-active-watch-screen-guard-veemak-original-imah7rhvzmyyqmgp.jpeg?q=70&crop=false",
+        "discount": "80",
+        "source_file": "mobile tablets.csv",
+        "id": "ae1e4f68",
+        "category": "Mobiles"
+      },
+      {
+        "name": "Proelite Tempered Glass Guard for Lenovo Tab M11 11 inch (Pack of 1)",
+        "price": "640",
+        "original_price": "1999",
+        "rating": "4.1",
+        "brand": "",
+        "image": "https://rukminim2.flixcart.com/image/416/416/xif0q/screen-guard/screen-guard/x/f/k/1packtemperedlenovom11-proelite-original-imagz6nhmmyhafwg.jpeg?q=70&crop=false",
+        "discount": "67",
+        "source_file": "mobile tablets.csv",
+        "id": "56da0b68",
+        "category": "Mobiles"
+      },
+      {
+        "name": "Eleqzun Flip Cover for Samsung Galaxy TAB A7 Lite 8.7\" INCH (2021) SM-T225 / SM-T220 (Black, Dual Protection, Pack of: 1)",
+        "price": "448",
+        "original_price": "999",
+        "rating": "4.2",
+        "brand": "Black",
+        "image": "https://rukminim2.flixcart.com/image/416/416/xif0q/cases-covers/flip-cover/h/g/z/ez-a7lite-blk-eleqzun-original-imahaf29qwhuybmq.jpeg?q=70&crop=false",
+        "discount": "55",
+        "source_file": "mobile tablets.csv",
+        "id": "d1cc7356",
+        "category": "Mobiles"
+$ cd frontend && ls -la
+
+total 11438
+drwxr-xr-x 191 root root 4530176 Aug  2 01:36 .
+drwxr-xr-x 226 root root 4706304 Aug  2 01:36 ..
+-rw-r--r--   1 root root     312 Aug  2 01:36 .gitignore
+-rw-r--r--   1 root root    3359 Aug  2 01:36 README.md
+drwxr-xr-x   9 root root   45056 Aug  2 01:36 build
+-rw-r--r--   1 root root 1240764 Aug  2 01:36 package-lock.json
+-rw-r--r--   1 root root    1683 Aug  2 01:36 package.json
+-rw-r--r--   1 root root      82 Aug  2 01:36 postcss.config.js
+drwxr-xr-x   8 root root   40960 Aug  2 01:36 public
+drwxr-xr-x 117 root root 1122304 Aug  2 01:36 src
+-rw-r--r--   1 root root   19313 Aug  2 01:36 tailwind.config.js
+$ cd frontend/src && ls -la
+
+bash: line 16: cd: frontend/src: No such file or directory
+$ cd /workspace/flipkart-2/flipkart-mern-master/frontend/src && ls -la
+
+total 6433
+drwxr-xr-x 117 root root 1122304 Aug  2 01:36 .
+drwxr-xr-x 191 root root 4530176 Aug  2 01:36 ..
+-rw-r--r--   1 root root    7779 Aug  2 01:36 App.js
+drwxr-xr-x   3 root root    8192 Aug  2 01:36 Routes
+drwxr-xr-x   8 root root   40960 Aug  2 01:36 actions
+drwxr-xr-x  28 root root  585728 Aug  2 01:36 assets
+drwxr-xr-x  31 root root  192512 Aug  2 01:36 components
+drwxr-xr-x   8 root root   28672 Aug  2 01:36 constants
+-rw-r--r--   1 root root     616 Aug  2 01:36 index.css
+-rw-r--r--   1 root root     655 Aug  2 01:36 index.js
+drwxr-xr-x   8 root root   40960 Aug  2 01:36 reducers
+-rw-r--r--   1 root root    2368 Aug  2 01:36 store.js
+drwxr-xr-x   6 root root   24576 Aug  2 01:36 utils
+$ find /workspace/flipkart-2/flipkart-mern-master/frontend/src -name "Home.*" -type f
+
+/workspace/flipkart-2/flipkart-mern-master/frontend/src/components/Home/Home.jsx
+$ cd /workspace/flipkart-2/flipkart-mern-master/frontend/src/components && ls -la
+
+total 1625
+drwxr-xr-x  31 root root  192512 Aug  2 01:36 .
+drwxr-xr-x 117 root root 1122304 Aug  2 01:36 ..
+drwxr-xr-x  10 root root   61440 Aug  2 01:36 Admin
+drwxr-xr-x  10 root root   45056 Aug  2 01:36 Cart
+drwxr-xr-x   9 root root   32768 Aug  2 01:36 Home
+drwxr-xr-x  10 root root   45056 Aug  2 01:36 Layouts
+-rw-r--r--   1 root root     510 Aug  2 01:36 NotFound.jsx
+drwxr-xr-x   6 root root   32768 Aug  2 01:36 Order
+drwxr-xr-x   3 root root   28672 Aug  2 01:36 ProductDetails
+drwxr-xr-x   4 root root   20480 Aug  2 01:36 Products
+drwxr-xr-x  10 root root   69632 Aug  2 01:36 User
+drwxr-xr-x   4 root root   12288 Aug  2 01:36 Wishlist
+$ ls -la /workspace/flipkart-2/flipkart-mern-master/frontend/src/components/Layouts/
+
+total 273
+drwxr-xr-x 10 root root  45056 Aug  2 01:36 .
+drwxr-xr-x 31 root root 192512 Aug  2 01:36 ..
+-rw-r--r--  1 root root    367 Aug  2 01:36 BackdropLoader.jsx
+-rw-r--r--  1 root root   2085 Aug  2 01:36 Categories.jsx
+drwxr-xr-x  3 root root  12288 Aug  2 01:36 Footer
+drwxr-xr-x  6 root root  24576 Aug  2 01:36 Header
+-rw-r--r--  1 root root    255 Aug  2 01:36 Loader.jsx
+-rw-r--r--  1 root root    193 Aug  2 01:36 MetaData.jsx
+-rw-r--r--  1 root root    954 Aug  2 01:36 MinCategory.jsx
+$ head -100 /workspace/uploads/All\ Categories-\ Buy\ Products\ Online\ at\ Best\ Price\ in\ India\ -\ All\ Categories\ _\ Flipkart.com.mhtml
+
+From: <Saved by Blink>
+Snapshot-Content-Location: https://www.flipkart.com/search?sid=tyy%2C4io&otracker=CLP_Filters&p%5B%5D=facets.brand%255B%255D%3DApple
+Subject: All Categories- Buy Products Online at Best Price in India - All Categories | Flipkart.com
+Date: Sat, 2 Aug 2025 13:48:04 +0530
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--pf0qPCMZ7gceAN4sEoYwvYBUUStsgX5DcBj17uwYzQ----"
+
+
+------MultipartBoundary--pf0qPCMZ7gceAN4sEoYwvYBUUStsgX5DcBj17uwYzQ----
+Content-Type: text/html
+Content-ID: <frame-850B3A7F0BC13D70A3876CF48A357169@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://www.flipkart.com/search?sid=tyy%2C4io&otracker=CLP_Filters&p%5B%5D=facets.brand%255B%255D%3DApple
+
+<!DOCTYPE html><html lang=3D"en"><head><meta http-equiv=3D"Content-Type" co=
+ntent=3D"text/html; charset=3DUTF-8"><link rel=3D"stylesheet" type=3D"text/=
+css" href=3D"cid:css-c2ee281e-9eb9-4338-9bd6-988c4f382ab9@mhtml.blink" /><l=
+ink href=3D"https://rukminim2.flixcart.com/" rel=3D"preconnect"><link rel=
+=3D"stylesheet" href=3D"https://static-assets-web.flixcart.com/fk-p-linchpi=
+n-web/fk-cp-zion/css/app_modules.chunk.c48a12.css"><link rel=3D"stylesheet"=
+ href=3D"https://static-assets-web.flixcart.com/fk-p-linchpin-web/fk-cp-zio=
+n/css/app.chunk.066267.css"> <meta http-equiv=3D"X-UA-Compatible" content=
+=3D"IE=3DEdge"><meta property=3D"fb:page_id" content=3D"102988293558"><meta=
+ property=3D"fb:admins" content=3D"658873552,624500995,100000233612389"><li=
+nk rel=3D"shortcut icon" href=3D"https://static-assets-web.flixcart.com/www=
+/promos/new/20150528-140547-favicon-retina.ico"><link type=3D"application/o=
+pensearchdescription+xml" rel=3D"search" href=3D"https://www.flipkart.com/o=
+sdd.xml?v=3D2"><meta property=3D"og:type" content=3D"website"><meta name=3D=
+"og_site_name" property=3D"og:site_name" content=3D"Flipkart.com"><link rel=
+=3D"apple-touch-icon" sizes=3D"57x57" href=3D"https://www.flipkart.com/appl=
+e-touch-icon-57x57.png"><link rel=3D"apple-touch-icon" sizes=3D"72x72" href=
+=3D"https://www.flipkart.com/apple-touch-icon-72x72.png"><link rel=3D"apple=
+-touch-icon" sizes=3D"114x114" href=3D"https://www.flipkart.com/apple-touch=
+-icon-114x114.png"><link rel=3D"apple-touch-icon" sizes=3D"144x144" href=3D=
+"https://www.flipkart.com/apple-touch-icon-144x144.png"><link rel=3D"apple-=
+touch-icon" href=3D"https://www.flipkart.com/apple-touch-icon-57x57.png"><m=
+eta name=3D"twitter:card" content=3D"app"><meta name=3D"twitter:site" conte=
+nt=3D"@flipkart"><meta name=3D"twitter:creator" content=3D"@flipkart"><meta=
+ name=3D"twitter:title" content=3D"Mobile Phones Online at Best Prices in I=
+ndia"><meta name=3D"twitter:description" content=3D"Shop for electronics, a=
+pparels &amp; more using our Flipkart app Free shipping &amp; COD."><meta n=
+ame=3D"twitter:app:country" content=3D"in"><meta name=3D"al:ios:app_name" c=
+ontent=3D"Flipkart"><meta name=3D"al:ios:app_store_id" content=3D"742044692=
+"><meta name=3D"twitter:app:name:iphone" content=3D"Flipkart"><meta name=3D=
+"twitter:app:id:iphone" content=3D"742044692"><meta name=3D"twitter:app:url=
+:iphone" content=3D"http://dl.flipkart.com/dl/home?"><meta name=3D"twitter:=
+app:name:ipad" content=3D"Flipkart"><meta name=3D"twitter:app:id:ipad" cont=
+ent=3D"742044692"><meta name=3D"twitter:app:url:ipad" content=3D"http://dl.=
+flipkart.com/dl/home?"><meta name=3D"twitter:app:name:googleplay" content=
+=3D"Flipkart"><meta name=3D"twitter:app:id:googleplay" content=3D"com.flipk=
+art.android"><meta name=3D"twitter:app:url:googleplay" content=3D"http://dl=
+.flipkart.com/dl/home?">    <link cust-ref-preload-css=3D"preload-css-custo=
+m-option" rel=3D"stylesheet" href=3D"https://static-assets-web.flixcart.com=
+/fk-p-linchpin-web/fk-cp-zion/css/CLP.chunk.b9bbf8.css"> <title>All Categor=
+ies- Buy Products Online at Best Price in India - All Categories | Flipkart=
+.com</title><meta name=3D"og_title" property=3D"og:title" content=3D"Mobile=
+ Phones Online at Best Prices in India"><meta name=3D"Keywords" content=3D"=
+Mobile Phones Store, Mobile Phones Store Online Shopping"> <meta name=3D"De=
+scription" content=3D"Buy mobile phones at best prices. Flipkart is the rig=
+ht platform for you to look for a mobile phone that fits your budget, techn=
+ical and design requirements as we have phones ranging from Rs 350 up to Rs=
+ 1,00,000+."><meta property=3D"og:description" content=3D"Buy mobile phones=
+ at best prices. Flipkart is the right platform for you to look for a mobil=
+e phone that fits your budget, technical and design requirements as we have=
+ phones ranging from Rs 350 up to Rs 1,00,000+.">  <link rel=3D"canonical" =
+href=3D"https://www.flipkart.com/mobile-phones-store">     <meta name=3D"og=
+_url" property=3D"og:url" content=3D"https://www.flipkart.com/mobile-phones=
+-store"><meta name=3D"msvalidate.01" content=3D"F4EEB3A0AFFDD385992A06E6920=
+C0AC3"> <!--[if IE 9 ]>
+	<script nonce=3D"4083910887040814560">
+		window.browserVersion =3D 'IE9';
+		document.documentElement.className +=3D ' ie9';
+	</script>
+	<![endif]--><!--[if !IE]><!--><!--<![endif]-->   <link rel=3D"stylesheet" =
+type=3D"text/css" href=3D"https://static-assets-web.flixcart.com/fk-p-linch=
+pin-web/fk-cp-zion/css/Browse.chunk.83db80.css" crossorigin=3D"anonymous"><=
+link rel=3D"stylesheet" type=3D"text/css" href=3D"https://static-assets-web=
+.flixcart.com/fk-p-linchpin-web/fk-cp-zion/css/SearchFeedback.chunk.244b23.=
+css" crossorigin=3D"anonymous"></head><body><div id=3D"container"><div><div=
+ class=3D"krHvwW"><div class=3D"J+HqMZ"><div class=3D"LOe-Xr"></div><div cl=
+ass=3D"Ja1j8k"><div class=3D"ngOQ7L"><div class=3D"F9+fd2"><a href=3D"https=
+://www.flipkart.com/"><img width=3D"75" src=3D"https://static-assets-web.fl=
+ixcart.com/fk-p-linchpin-web/fk-cp-zion/img/flipkart-plus_8d85f4.png" alt=
+=3D"Flipkart" title=3D"Flipkart" class=3D"W5mR4e"></a><a class=3D"MwbhDR" h=
+ref=3D"https://www.flipkart.com/plus">Explore <span class=3D"s4NJ5L">Plus</=
+span><img width=3D"10" src=3D"https://static-assets-web.flixcart.com/fk-p-l=
+inchpin-web/fk-cp-zion/img/plus_aef861.png"></a></div></div><div class=3D"k=
+Rd8Cs"><form class=3D"Hy6F9O header-form-search" action=3D"https://www.flip=
+kart.com/search" method=3D"GET"><div class=3D"col-12-12 BnmXvV"><div class=
+=3D"MoPwtI"><input class=3D"zDPmFV" type=3D"text" title=3D"Search for produ=
+cts, brands and more" name=3D"q" autocomplete=3D"off" placeholder=3D"Search=
+ for products, brands and more" value=3D""></div><button class=3D"MJG8Up" t=
+ype=3D"submit"><svg width=3D"20" height=3D"20" viewBox=3D"0 0 17 18" class=
+=3D"" xmlns=3D"http://www.w3.org/2000/svg"><g fill=3D"#2874F1" fill-rule=3D=
+"evenodd"><path class=3D"EwE-Fa" d=3D"m11.618 9.897l4.225 4.212c.092.092.10=
+1.232.02.313l-1.465 1.46c-.081.081-.221.072-.314-.02l-4.216-4.203"></path><=
+path class=3D"EwE-Fa" d=3D"m6.486 10.901c-2.42 0-4.381-1.956-4.381-4.368 0-=
+2.413 1.961-4.369 4.381-4.369 2.42 0 4.381 1.956 4.381 4.369 0 2.413-1.961 =
+$ cp /workspace/organized_category_data.json /workspace/flipkart-2/flipkart-mern-master/frontend/public/data/
+
+cp: cannot create regular file '/workspace/flipkart-2/flipkart-mern-master/frontend/public/data/': Not a directory
+$ mkdir -p /workspace/flipkart-2/flipkart-mern-master/frontend/public/data && cp /workspace/organized_category_data.json /workspace/flipkart-2/flipkart-mern-master/frontend/public/data/
+
+$ cd /workspace/flipkart-2/flipkart-mern-master && pnpm i
+
+Progress: resolved 1, reused 0, downloaded 0, added 0
+Progress: resolved 16, reused 0, downloaded 2, added 0
+Progress: resolved 45, reused 4, downloaded 8, added 0
+Progress: resolved 69, reused 10, downloaded 19, added 0
+Progress: resolved 90, reused 12, downloaded 43, added 0
+Progress: resolved 128, reused 32, downloaded 63, added 0
+Progress: resolved 149, reused 41, downloaded 80, added 0
+Progress: resolved 170, reused 45, downloaded 91, added 0
+Progress: resolved 185, reused 46, downloaded 102, added 0
+Progress: resolved 198, reused 46, downloaded 115, added 0
+Progress: resolved 214, reused 48, downloaded 129, added 0
+Progress: resolved 233, reused 57, downloaded 141, added 0
+ WARN  1 deprecated subdependencies found: q@1.5.1
+Progress: resolved 237, reused 58, downloaded 161, added 0
+Packages: +237
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Progress: resolved 237, reused 58, downloaded 165, added 0
+Progress: resolved 237, reused 58, downloaded 173, added 0
+Progress: resolved 237, reused 58, downloaded 176, added 0
+Progress: resolved 237, reused 58, downloaded 176, added 4
+Progress: resolved 237, reused 58, downloaded 176, added 21
+Progress: resolved 237, reused 58, downloaded 176, added 49
+Progress: resolved 237, reused 58, downloaded 176, added 80
+Progress: resolved 237, reused 58, downloaded 176, added 118
+Progress: resolved 237, reused 58, downloaded 176, added 123
+Progress: resolved 237, reused 58, downloaded 176, added 131
+Progress: resolved 237, reused 58, downloaded 176, added 136
+Progress: resolved 237, reused 58, downloaded 176, added 148
+Progress: resolved 237, reused 58, downloaded 176, added 152
+Progress: resolved 237, reused 58, downloaded 176, added 163
+Progress: resolved 237, reused 58, downloaded 176, added 165
+Progress: resolved 237, reused 58, downloaded 176, added 178
+Progress: resolved 237, reused 58, downloaded 176, added 198
+Progress: resolved 237, reused 58, downloaded 176, added 210
+Progress: resolved 237, reused 58, downloaded 176, added 215
+Progress: resolved 237, reused 58, downloaded 176, added 222
+Progress: resolved 237, reused 58, downloaded 176, added 225
+Progress: resolved 237, reused 58, downloaded 177, added 231
+Progress: resolved 237, reused 58, downloaded 177, added 232
+Progress: resolved 237, reused 58, downloaded 177, added 234
+Progress: resolved 237, reused 58, downloaded 178, added 234
+Progress: resolved 237, reused 58, downloaded 179, added 234
+Progress: resolved 237, reused 58, downloaded 179, added 235
+Progress: resolved 237, reused 58, downloaded 179, added 236
+Progress: resolved 237, reused 58, downloaded 179, added 237
+Progress: resolved 237, reused 58, downloaded 179, added 237, done
+
+dependencies:
++ @sendgrid/mail 7.7.0 (8.1.5 is available)
++ bcryptjs 2.4.3 (3.0.2 is available)
++ body-parser 1.20.3 (2.2.0 is available)
++ cloudinary 1.41.3 (2.7.0 is available)
++ concurrently 7.6.0 (9.2.0 is available)
++ cookie-parser 1.4.7
++ dotenv 14.3.2 (17.2.1 is available)
++ express 4.21.2 (5.1.0 is available)
++ express-fileupload 1.5.2
++ jsonwebtoken 8.5.1 (9.0.2 is available)
++ mongoose 6.13.8 (8.17.0 is available)
++ nodemailer 6.10.1 (7.0.5 is available)
++ paytmchecksum 1.5.1
++ stripe 8.222.0 (18.4.0 is available)
++ uuid 8.3.2 (11.1.0 is available)
++ validator 13.15.15
+
+╭ Warning ─────────────────────────────────────────────────────────────────────╮
+│                                                                              │
+│   Ignored build scripts: core-js.                                            │
+│   Run "pnpm approve-builds" to pick which dependencies should be allowed     │
+│   to run scripts.                                                            │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+Done in 1m 5.6s using pnpm v10.14.0
+$ cd /workspace/flipkart-2/flipkart-mern-master && pnpm run frontend
+
+
+> flipkart@1.0.0 frontend /workspace/flipkart-2/flipkart-mern-master
+> npm start --prefix frontend
+
+
+> frontend@0.1.0 start
+> react-scripts start
+
+sh: 1: react-scripts: not found
+ ELIFECYCLE  Command failed.

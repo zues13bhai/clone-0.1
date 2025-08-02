@@ -1,0 +1,22 @@
+$ cd /workspace/uploads && ls -la
+total 982555
+drwxr-xr-x    15 root root  51077120 Aug  2 02:00 .
+drwxr-xr-x 89066 root root 904015872 Aug  2 02:03 ..
+-rw-r--r--     1 root root    783669 Aug  2 01:31 All Categories- Buy Products Online at Best Price in India - All Categories _ Flipkart.com.mhtml
+-rw-r--r--     1 root root   1054683 Aug  2 01:31 Home & Kitchen.csv
+-rw-r--r--     1 root root    616127 Aug  2 01:31 fasion.csv
+-rw-r--r--     1 root root   1821212 Aug  2 01:31 flipkart-2.zip
+-rw-r--r--     1 root root      4379 Aug  2 01:31 flipkart-product-detail-pages (1).csv
+-rw-r--r--     1 root root       220 Aug  2 01:31 flipkart-product-detail-pages.csv
+-rw-r--r--     1 root root    426540 Aug  2 01:31 footwear.csv
+-rw-r--r--     1 root root    929802 Aug  2 01:31 furniture.csv
+-rw-r--r--     1 root root    622540 Aug  2 01:31 mobile tablets.csv
+-rw-r--r--     1 root root    186093 Aug  2 01:31 mobile.csv
+-rw-r--r--     1 root root   1130818 Aug  2 01:31 tv & appliances.csv
+-rw-r--r--     1 root root  21808546 Aug  2 02:00 updated category.zip
+-rw-r--r--     1 root root  21655277 Aug  2 02:00 updated product.zip
+$ cd /workspace/uploads && unzip -q "updated category.zip" -d updated_category/ && unzip -q "updated product.zip" -d updated_product/ && echo "Extraction completed"
+
+Extraction completed
+$ cd /workspace/uploads && find updated_category/ updated_product/ -type f -name "*.csv" -o -name "*.json" | head -20
+

@@ -1,0 +1,14 @@
+$ cd /workspace && ls -la
+total 25838
+drwxr-xr-x 299 root root 13238272 Aug  2 01:39 .
+drwxr-xr-x   1 root root      119 Aug  2 01:27 ..
+drwxr-xr-x   2 root root     4096 Aug  2 01:35 .MGXTools
+drwxr-xr-x  50 root root   208896 Jul 31 10:04 .git
+-rw-r--r--   1 root root     1472 Jul 31 10:04 .gitattributes
+-rw-r--r--   1 root root      476 Jul 31 10:04 .gitignore
+-rw-r--r--   1 root root    37733 Aug  2 01:39 .timeline.json
+-rw-r--r--   1 root root    21920 Aug  2 01:38 category_data_summary.json
+-rw-r--r--   1 root root   179297 Aug  2 01:38 code.ipynb
+drwxr-xr-x 230 root root  4952064 Aug  2 01:36 flipkart-2
+-rw-r--r--   1 root root   202120 Aug  2 01:38 organized_category_data.json
+drwxr-xr-x  13 root root  7610368 Aug  2 01:31 uploads

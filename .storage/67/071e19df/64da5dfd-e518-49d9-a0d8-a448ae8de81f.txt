@@ -1,0 +1,69 @@
+$ cd /workspace/uploads && ls -la
+total 982555
+drwxr-xr-x    15 root root  51077120 Aug  2 02:00 .
+drwxr-xr-x 89066 root root 904015872 Aug  2 02:03 ..
+-rw-r--r--     1 root root    783669 Aug  2 01:31 All Categories- Buy Products Online at Best Price in India - All Categories _ Flipkart.com.mhtml
+-rw-r--r--     1 root root   1054683 Aug  2 01:31 Home & Kitchen.csv
+-rw-r--r--     1 root root    616127 Aug  2 01:31 fasion.csv
+-rw-r--r--     1 root root   1821212 Aug  2 01:31 flipkart-2.zip
+-rw-r--r--     1 root root      4379 Aug  2 01:31 flipkart-product-detail-pages (1).csv
+-rw-r--r--     1 root root       220 Aug  2 01:31 flipkart-product-detail-pages.csv
+-rw-r--r--     1 root root    426540 Aug  2 01:31 footwear.csv
+-rw-r--r--     1 root root    929802 Aug  2 01:31 furniture.csv
+-rw-r--r--     1 root root    622540 Aug  2 01:31 mobile tablets.csv
+-rw-r--r--     1 root root    186093 Aug  2 01:31 mobile.csv
+-rw-r--r--     1 root root   1130818 Aug  2 01:31 tv & appliances.csv
+-rw-r--r--     1 root root  21808546 Aug  2 02:00 updated category.zip
+-rw-r--r--     1 root root  21655277 Aug  2 02:00 updated product.zip
+$ cd /workspace/uploads && unzip -q "updated category.zip" -d updated_category/ && unzip -q "updated product.zip" -d updated_product/ && echo "Extraction completed"
+
+Extraction completed
+$ cd /workspace/uploads && find updated_category/ updated_product/ -type f -name "*.csv" -o -name "*.json" | head -20
+
+$ cd /workspace/uploads && ls -la updated_category/ && ls -la updated_product/
+
+total 942464
+drwxr-xr-x  43 root root  27082752 Aug  2 02:04 .
+drwxr-xr-x 671 root root 641970176 Aug  2 02:04 ..
+drwxrwxrwx  13 root root   1175552 Jul 31 12:34 category
+drwxrwxrwx 322 root root 294854656 Jul 31 12:34 product
+total 1028548
+drwxr-xr-x 129 root root 116408320 Aug  2 02:04 .
+drwxr-xr-x 671 root root 641970176 Aug  2 02:04 ..
+dr-xr-xr-x 322 root root 294854656 Jul 31 12:35 product
+$ cd /workspace/uploads && ls -la updated_category/category/ && ls -la updated_product/product/ | head -20
+
+total 28721
+drwxrwxrwx 13 root root  1175552 Jul 31 12:34 .
+drwxr-xr-x 43 root root 27082752 Aug  2 02:04 ..
+-rw-rw-rw-  1 root root   136161 Jul 31 12:04 aristocrat-.html
+-rw-rw-rw-  1 root root    80760 Jul 31 12:04 beauty-toys--sports.html
+-rw-rw-rw-  1 root root    44031 Jul 31 08:23 electronics--accesories.html
+-rw-rw-rw-  1 root root   118107 Jul 31 12:04 footware.html
+-rw-rw-rw-  1 root root   191596 Jul 31 12:04 home-and-kitchen.html
+-rw-rw-rw-  1 root root   113576 Jul 31 12:04 men-fashion.html
+-rw-rw-rw-  1 root root    78850 Jul 31 08:23 mobiles.html
+-rw-rw-rw-  1 root root        0 Jul 31 08:23 qr-code.html
+-rw-rw-rw-  1 root root   131431 Jul 31 12:04 smart-gadget.html
+-rw-rw-rw-  1 root root   109440 Jul 31 12:04 tv--appliances-.html
+-rw-rw-rw-  1 root root   145765 Jul 31 12:04 women-fashion.html
+total 688979
+dr-xr-xr-x 322 root root 294854656 Jul 31 12:35 .
+drwxr-xr-x 129 root root 116408320 Aug  2 02:04 ..
+-rw-rw-rw-   1 root root    947404 Jul 31 12:02 006f52e9102a8d3be2fe5614f42ba989.html
+-rw-rw-rw-   1 root root    920936 Jul 31 12:02 01161aaa0b6d1345dd8fe4e481144d84.html
+-rw-rw-rw-   1 root root    918121 Jul 31 12:02 013d407166ec4fa56eb1e1f8cbe183b9.html
+-rw-rw-rw-   1 root root    918800 Jul 31 12:02 02522a2b2726fb0a03bb19f2d8d9524d.html
+-rw-rw-rw-   1 root root    919300 Jul 31 12:02 0266e33d3f546cb5436a10798e657d97.html
+-rw-rw-rw-   1 root root    918295 Jul 31 12:02 02e74f10e0327ad868d138f2b4fdd6f0.html
+-rw-rw-rw-   1 root root    922529 Jul 31 12:02 0336dcbab05b9d5ad24f4333c7658a0e.html
+-rw-rw-rw-   1 root root    922288 Jul 31 12:02 03afdbd66e7929b125f8597834fa83a4.html
+-rw-rw-rw-   1 root root    919450 Jul 31 12:02 03c6b06952c750899bb03d998e631860.html
+-rw-rw-rw-   1 root root    930017 Jul 31 12:02 045117b0e0a11a242b9765e79cbf113f.html
+-rw-rw-rw-   1 root root    920897 Jul 31 12:02 060ad92489947d410d897474079c1477.html
+-rw-rw-rw-   1 root root    920572 Jul 31 12:02 06138bc5af6023646ede0e1f7c1eac75.html
+-rw-rw-rw-   1 root root    919281 Jul 31 12:02 06409663226af2f3114485aa4e0a23b4.html
+-rw-rw-rw-   1 root root    918280 Jul 31 12:02 069059b7ef840f0c74a814ec9237b6ec.html
+-rw-rw-rw-   1 root root    920729 Jul 31 12:02 06eb61b839a0cefee4967c67ccb099dc.html
+-rw-rw-rw-   1 root root    921599 Jul 31 12:02 072b030ba126b2f4b2374f342be9ed44.html
+-rw-rw-rw-   1 root root    919383 Jul 31 12:02 0777d5c17d4066b82ab86dff8a46af6f.html

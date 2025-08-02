@@ -1,0 +1,1 @@
+$ cd /workspace/flipkart-2/flipkart-mern-master/frontend && npm run lint --if-present

@@ -1,0 +1,138 @@
+$ cd /workspace && ls -la
+total 25838
+drwxr-xr-x 299 root root 13238272 Aug  2 01:39 .
+drwxr-xr-x   1 root root      119 Aug  2 01:27 ..
+drwxr-xr-x   2 root root     4096 Aug  2 01:35 .MGXTools
+drwxr-xr-x  50 root root   208896 Jul 31 10:04 .git
+-rw-r--r--   1 root root     1472 Jul 31 10:04 .gitattributes
+-rw-r--r--   1 root root      476 Jul 31 10:04 .gitignore
+-rw-r--r--   1 root root    37733 Aug  2 01:39 .timeline.json
+-rw-r--r--   1 root root    21920 Aug  2 01:38 category_data_summary.json
+-rw-r--r--   1 root root   179297 Aug  2 01:38 code.ipynb
+drwxr-xr-x 230 root root  4952064 Aug  2 01:36 flipkart-2
+-rw-r--r--   1 root root   202120 Aug  2 01:38 organized_category_data.json
+drwxr-xr-x  13 root root  7610368 Aug  2 01:31 uploads
+$ cd /workspace/flipkart-2 && ls -la
+
+total 22360
+drwxr-xr-x 230 root root  4952064 Aug  2 01:36 .
+drwxr-xr-x 299 root root 13238272 Aug  2 01:39 ..
+drwxr-xr-x 226 root root  4706304 Aug  2 01:36 flipkart-mern-master
+$ cd /workspace/flipkart-2/flipkart-mern-master && ls -la
+
+total 14185
+drwxr-xr-x 226 root root 4706304 Aug  2 01:36 .
+drwxr-xr-x 230 root root 4952064 Aug  2 01:36 ..
+-rw-r--r--   1 root root      74 Aug  2 01:36 .gitignore
+-rw-r--r--   1 root root    1068 Aug  2 01:36 LICENSE
+-rw-r--r--   1 root root      27 Aug  2 01:36 Procfile
+-rw-r--r--   1 root root    4790 Aug  2 01:36 README.md
+drwxr-xr-x  21 root root   94208 Aug  2 01:36 backend
+drwxr-xr-x 191 root root 4530176 Aug  2 01:36 frontend
+-rw-r--r--   1 root root  231202 Aug  2 01:36 package-lock.json
+-rw-r--r--   1 root root     969 Aug  2 01:36 package.json
+-rw-r--r--   1 root root    1235 Aug  2 01:36 server.js
+-rw-r--r--   1 root root     190 Aug  2 01:36 vercel.json
+$ head -50 /workspace/organized_category_data.json
+
+{
+  "categories": {
+    "Mobiles": [
+      {
+        "name": "Case-Magic 2 in 1 Universal Stylus pen with Fine Point Disc Tip+Micro-Knit Hybrid Fiber Tip Stylus (Grey)",
+        "price": "250",
+        "original_price": "999",
+        "rating": "4",
+        "brand": "Case-Magic",
+        "image": "https://rukminim2.flixcart.com/image/416/416/xif0q/stylus/o/t/3/2-in-1-universal-stylus-pen-with-fine-point-disc-tip-micro-knit-original-imahamrfxadwzrew.jpeg?q=70&crop=false",
+        "discount": "74",
+        "source_file": "mobile tablets.csv",
+        "id": "6cc86ccc",
+        "category": "Mobiles"
+      },
+      {
+        "name": "Mobofix Noise fit Active watch screen guard Charging Pad",
+        "price": "197",
+        "original_price": "999",
+        "rating": "3.4",
+        "brand": "Mobofix",
+        "image": "https://rukminim2.flixcart.com/image/416/416/xif0q/charging-pad/0/f/h/noise-fit-active-watch-screen-guard-veemak-original-imah7rhvzmyyqmgp.jpeg?q=70&crop=false",
+        "discount": "80",
+        "source_file": "mobile tablets.csv",
+        "id": "ae1e4f68",
+        "category": "Mobiles"
+      },
+      {
+        "name": "Proelite Tempered Glass Guard for Lenovo Tab M11 11 inch (Pack of 1)",
+        "price": "640",
+        "original_price": "1999",
+        "rating": "4.1",
+        "brand": "",
+        "image": "https://rukminim2.flixcart.com/image/416/416/xif0q/screen-guard/screen-guard/x/f/k/1packtemperedlenovom11-proelite-original-imagz6nhmmyhafwg.jpeg?q=70&crop=false",
+        "discount": "67",
+        "source_file": "mobile tablets.csv",
+        "id": "56da0b68",
+        "category": "Mobiles"
+      },
+      {
+        "name": "Eleqzun Flip Cover for Samsung Galaxy TAB A7 Lite 8.7\" INCH (2021) SM-T225 / SM-T220 (Black, Dual Protection, Pack of: 1)",
+        "price": "448",
+        "original_price": "999",
+        "rating": "4.2",
+        "brand": "Black",
+        "image": "https://rukminim2.flixcart.com/image/416/416/xif0q/cases-covers/flip-cover/h/g/z/ez-a7lite-blk-eleqzun-original-imahaf29qwhuybmq.jpeg?q=70&crop=false",
+        "discount": "55",
+        "source_file": "mobile tablets.csv",
+        "id": "d1cc7356",
+        "category": "Mobiles"
+$ cd frontend && ls -la
+
+total 11438
+drwxr-xr-x 191 root root 4530176 Aug  2 01:36 .
+drwxr-xr-x 226 root root 4706304 Aug  2 01:36 ..
+-rw-r--r--   1 root root     312 Aug  2 01:36 .gitignore
+-rw-r--r--   1 root root    3359 Aug  2 01:36 README.md
+drwxr-xr-x   9 root root   45056 Aug  2 01:36 build
+-rw-r--r--   1 root root 1240764 Aug  2 01:36 package-lock.json
+-rw-r--r--   1 root root    1683 Aug  2 01:36 package.json
+-rw-r--r--   1 root root      82 Aug  2 01:36 postcss.config.js
+drwxr-xr-x   8 root root   40960 Aug  2 01:36 public
+drwxr-xr-x 117 root root 1122304 Aug  2 01:36 src
+-rw-r--r--   1 root root   19313 Aug  2 01:36 tailwind.config.js
+$ cd frontend/src && ls -la
+
+bash: line 16: cd: frontend/src: No such file or directory
+$ cd /workspace/flipkart-2/flipkart-mern-master/frontend/src && ls -la
+
+total 6433
+drwxr-xr-x 117 root root 1122304 Aug  2 01:36 .
+drwxr-xr-x 191 root root 4530176 Aug  2 01:36 ..
+-rw-r--r--   1 root root    7779 Aug  2 01:36 App.js
+drwxr-xr-x   3 root root    8192 Aug  2 01:36 Routes
+drwxr-xr-x   8 root root   40960 Aug  2 01:36 actions
+drwxr-xr-x  28 root root  585728 Aug  2 01:36 assets
+drwxr-xr-x  31 root root  192512 Aug  2 01:36 components
+drwxr-xr-x   8 root root   28672 Aug  2 01:36 constants
+-rw-r--r--   1 root root     616 Aug  2 01:36 index.css
+-rw-r--r--   1 root root     655 Aug  2 01:36 index.js
+drwxr-xr-x   8 root root   40960 Aug  2 01:36 reducers
+-rw-r--r--   1 root root    2368 Aug  2 01:36 store.js
+drwxr-xr-x   6 root root   24576 Aug  2 01:36 utils
+$ find /workspace/flipkart-2/flipkart-mern-master/frontend/src -name "Home.*" -type f
+
+/workspace/flipkart-2/flipkart-mern-master/frontend/src/components/Home/Home.jsx
+$ cd /workspace/flipkart-2/flipkart-mern-master/frontend/src/components && ls -la
+
+total 1625
+drwxr-xr-x  31 root root  192512 Aug  2 01:36 .
+drwxr-xr-x 117 root root 1122304 Aug  2 01:36 ..
+drwxr-xr-x  10 root root   61440 Aug  2 01:36 Admin
+drwxr-xr-x  10 root root   45056 Aug  2 01:36 Cart
+drwxr-xr-x   9 root root   32768 Aug  2 01:36 Home
+drwxr-xr-x  10 root root   45056 Aug  2 01:36 Layouts
+-rw-r--r--   1 root root     510 Aug  2 01:36 NotFound.jsx
+drwxr-xr-x   6 root root   32768 Aug  2 01:36 Order
+drwxr-xr-x   3 root root   28672 Aug  2 01:36 ProductDetails
+drwxr-xr-x   4 root root   20480 Aug  2 01:36 Products
+drwxr-xr-x  10 root root   69632 Aug  2 01:36 User
+drwxr-xr-x   4 root root   12288 Aug  2 01:36 Wishlist
